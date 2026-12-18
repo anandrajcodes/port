@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5a5552"/>
+      <stop offset="1" stop-color="#2a2726"/>
+    </linearGradient>
+    <linearGradient id="f" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#bdb6af"/>
+      <stop offset="1" stop-color="#8f8882"/>
+    </linearGradient>
+  </defs>
+  <!-- Placeholder portrait: replace /public/images/anand-placeholder.svg (or site.photo in lib/data.ts) with a real photo -->
+  <path d="M60 800c10-150 90-235 240-245 150 10 230 95 240 245z" fill="url(#s)"/>
+  <path d="M255 520h90l-8 60h-74z" fill="url(#f)"/>
+  <ellipse cx="300" cy="400" rx="112" ry="138" fill="url(#f)"/>
+  <path d="M188 375c-6-110 70-160 128-156 78 4 118 64 106 150-22-48-64-74-118-74s-92 30-116 80z" fill="#2f2b29"/>
+  <text x="300" y="700" text-anchor="middle" font-family="ui-monospace,monospace" font-size="18" letter-spacing="3" fill="#cfc8c1">YOUR PHOTO HERE</text>
+</svg>
