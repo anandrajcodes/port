@@ -1,7 +1,6 @@
 "use client";
 import "./design2.css";
 import Image from "next/image";
-import { DM_Mono, Manrope } from "next/font/google";
 import { useState } from "react";
 import {
   ArrowDown,
@@ -23,8 +22,6 @@ import { coding, cooking, education, poems, projects, site, skillGroups, timelin
 import { useCodingStats } from "@/components/useCodingStats";
 import ProfileSwitch from "@/components/ProfileSwitch";
 
-const manrope = Manrope({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800"] });
-const dmMono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"] });
 
 const ICONS = [Code2, Layers, Layers, Database, Sparkles, Wrench, Cloud];
 const linkedin = site.socials.find((s) => s.label === "LinkedIn")?.href;
@@ -68,7 +65,7 @@ export default function DeveloperPortfolio() {
   };
 
   return (
-    <div className={`d2 min-h-[100svh] ${manrope.className}`} style={{ ["--mono" as string]: dmMono.style.fontFamily }}>
+    <div className="d2 min-h-[100svh]">
       <ProfileSwitch className="!bottom-5 !left-5 !right-auto !top-auto border border-[#292a2d] bg-[#141416] text-[#a9f0d0]" />
       <header className="topbar">
         <a className="brand" href="#home" aria-label="Anand Raj home">
