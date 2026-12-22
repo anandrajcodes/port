@@ -54,7 +54,7 @@ export default function Loader() {
         <span>
           <b className="font-medium">{site.name}</b> <span className="text-white/50">· Portfolio</span>
         </span>
-        <span className="hidden text-white/60 sm:block">Web · Apps · AI/ML · UI/UX · Problem solving</span>
+        <span className="hidden text-white/60 sm:block">Explorer · Developer · Recruiter · Foodie & Poet</span>
       </div>
       <div className="absolute inset-x-6 bottom-8 flex items-end justify-between md:inset-x-10 md:bottom-10">
         <div>

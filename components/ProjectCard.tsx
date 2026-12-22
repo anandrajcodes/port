@@ -30,6 +30,11 @@ export default function ProjectCard({ p, flip = false }: { p: Project; flip?: bo
             ))}
           </ul>
           <p className="mt-5 font-mono text-[11px] leading-relaxed text-muted">{p.stack.join(" · ")}</p>
+          {p.live && (
+            <a href={p.live} target="_blank" rel="noreferrer" className="btn-primary mt-6">
+              Visit live site <span className="arrow">↗</span>
+            </a>
+          )}
         </div>
         <div className="py-4">
           <DeviceMock project={p} />

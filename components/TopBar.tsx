@@ -6,7 +6,7 @@ import LocalTime from "./LocalTime";
 
 export default function TopBar() {
   const { open } = useUI();
-  const isHome = usePathname() === "/";
+  const isHome = usePathname() === "/classic";
 
   const menuBtn = (
     <button onClick={() => open("menu")} className="pill group font-medium" aria-label="Open menu">
@@ -25,7 +25,7 @@ export default function TopBar() {
         {isHome ? (
           menuBtn
         ) : (
-          <Link href="/#works" className="pill font-medium">
+          <Link href="/classic#works" className="pill font-medium">
             <span aria-hidden>←</span> Back to the doors
           </Link>
         )}

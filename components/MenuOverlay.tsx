@@ -9,11 +9,12 @@ export default function MenuOverlay({ open }: { open: boolean }) {
   const router = useRouter();
 
   const items: { label: string; go: () => void }[] = [
-    { label: "Home", go: () => router.push("/") },
+    { label: "Home", go: () => router.push("/classic") },
+    { label: "Switch profile", go: () => router.push("/") },
     ...services.map((s) => ({ label: s.title, go: () => router.push(`/${s.slug}`) })),
     {
       label: "My story",
-      go: () => (location.pathname === "/" ? scrollToId("story") : router.push("/#story")),
+      go: () => (location.pathname === "/classic" ? scrollToId("story") : router.push("/classic#story")),
     },
     { label: "Contact", go: () => setTimeout(() => openPanel("contact"), 50) },
   ];

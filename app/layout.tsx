@@ -3,8 +3,7 @@ import { Onest } from "next/font/google";
 import "./globals.css";
 import { UIProvider } from "@/components/UIProvider";
 import SmoothScroll from "@/components/SmoothScroll";
-import TopBar from "@/components/TopBar";
-import PullCord from "@/components/PullCord";
+import SiteChrome from "@/components/SiteChrome";
 
 const onest = Onest({ subsets: ["latin"], variable: "--font-onest", display: "swap" });
 
@@ -25,8 +24,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <UIProvider>
           <SmoothScroll />
-          <TopBar />
-          <PullCord />
+          <SiteChrome />
           {children}
         </UIProvider>
       </body>

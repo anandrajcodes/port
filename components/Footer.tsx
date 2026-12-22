@@ -32,9 +32,9 @@ export default function Footer() {
           Hire me <span className="arrow !bg-[#1a1818] !text-[#ece7e2]">→</span>
         </button>
         <Link
-          href="/#works"
+          href="/classic#works"
           onClick={(e) => {
-            if (location.pathname === "/") {
+            if (location.pathname === "/classic") {
               e.preventDefault();
               scrollToId("works");
             }
@@ -62,10 +62,10 @@ export default function Footer() {
           <p className="mono mb-4 !text-[10px] text-white/45">Navigate</p>
           <ul className="space-y-2">
             <li>
-              <Link href="/" className="hover:text-white/60">Home</Link>
+              <Link href="/classic" className="hover:text-white/60">Home</Link>
             </li>
             <li>
-              <Link href="/#story" className="hover:text-white/60">My story</Link>
+              <Link href="/classic#story" className="hover:text-white/60">My story</Link>
             </li>
             <li>
               <button onClick={() => open("contact")} className="hover:text-white/60">Contact</button>

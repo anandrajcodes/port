@@ -7,11 +7,13 @@ export const site = {
   timezone: "Asia/Kolkata",
   tagline: "Engineering student · Full-stack & AI/ML",
   // EDITABLE PLACEHOLDERS — replace with your real details (left blank on purpose, nothing invented).
-  email: "", // e.g. "you@example.com" — used for the mailto fallback in the contact form
+  email: "metheanandraj@gmail.com",
+  resume: "/files/anand-raj-resume.pdf",
   socials: [
     { label: "GitHub", href: "https://github.com/anandrajcodes" },
     { label: "LeetCode", href: "https://leetcode.com/u/anandrajcodes/" },
     { label: "CodeChef", href: "https://www.codechef.com/users/anandrajcodes" },
+    { label: "LinkedIn", href: "https://linkedin.com/in/anandrajworks" },
   ],
   photo: "/images/anand.webp",
 };
@@ -59,6 +61,8 @@ export type Project = {
   mock: MockKind;
   device: "monitor" | "phone" | "laptop";
   placeholder?: boolean;
+  live?: string; // link to the deployed project
+  github?: string; // source repository
 };
 
 export const projects: Record<string, Project> = {
@@ -77,6 +81,7 @@ export const projects: Record<string, Project> = {
     tags: ["OCR", "NLP", "Fuzzy matching"],
     stack: ["React.js", "Tailwind CSS", "FastAPI", "Tesseract", "spaCy", "PostgreSQL", "Celery", "Redis"],
     mock: "verifai",
+    github: "https://github.com/anandrajcodes/verifai",
     device: "monitor",
   },
   soilhealth: {
@@ -94,6 +99,7 @@ export const projects: Record<string, Project> = {
     tags: ["Random Forest", "Classification", "Streamlit"],
     stack: ["Python", "Pandas", "Scikit-learn", "FastAPI", "Streamlit", "Joblib"],
     mock: "soil",
+    github: "https://github.com/anandrajcodes/kisaan-sathi",
     device: "laptop",
   },
   onlyresume: {
@@ -107,6 +113,8 @@ export const projects: Record<string, Project> = {
     tags: ["Auth", "File uploads", "REST API"],
     stack: ["React", "Node.js", "Express.js", "MongoDB Atlas", "Mongoose", "Cloudinary", "JWT"],
     mock: "resume",
+    github: "https://github.com/anandrajcodes/onlyresume",
+    live: "https://onlyresume-mocha.vercel.app/",
     device: "monitor",
   },
   attendance: {
@@ -160,6 +168,8 @@ export const projects: Record<string, Project> = {
     tags: ["PDF.js", "Fullscreen", "HUD"],
     stack: ["HTML", "CSS", "JavaScript", "PDF.js"],
     mock: "pdf",
+    github: "https://github.com/anandrajcodes/c-scroll",
+    live: "https://anandrajcodes.github.io/c-scroll/",
     device: "monitor",
   },
 };
@@ -303,3 +313,6 @@ export const cooking = [
   { src: "/images/cooking/c10.jpg", w: 1400, h: 1050, caption: "Dish 10" },
   { src: "/images/cooking/c11.jpg", w: 1400, h: 1867, caption: "Dish 11" },
 ];
+
+// Poems shown on the "Foodie & Poet" profile (/kitchen). Use "" for a blank line between stanzas.
+export const poems: { title: string; lines: string[] }[] = [];
